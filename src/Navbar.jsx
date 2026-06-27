@@ -38,7 +38,7 @@ box-shadow: 2px 2px 2px 2px #FFD700 ;
 
 
 
- <nav className="navbar navbar-dark bg-dark">
+ <nav className="navbar navbar-dark bg-dark ">
   <div className="container-fluid">
     <Link className="navbar-brand" to={"/"}>SHARMA FOOD</Link>
     <button className="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasDarkNavbar" aria-controls="offcanvasDarkNavbar" aria-label="Toggle navigation">

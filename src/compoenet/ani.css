@@ -1,0 +1,26 @@
+.box2
+{
+    background-color: aqua;
+    height: 40px;
+    border-radius: 30px 30px 30px 30px;
+    width: 120px;
+    animation-name: vishal;
+    animation-duration: 2s;
+    animation-timing-function: ease-in;
+    animation-delay:10ms;
+    animation-iteration-count:infinite;
+    animation-direction:alternate;
+    position: relative;
+}
+
+@keyframes vishal
+{
+    from
+    {
+top:0px;
+    }
+    to
+    {
+top:30px
+    }
+}
